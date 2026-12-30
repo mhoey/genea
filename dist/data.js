@@ -938,7 +938,7 @@ window.GENEA_DATA = {
           "date": {
             "qualifier": "exact",
             "year": 2026,
-            "month": 11,
+            "month": 9,
             "day": 4
           },
           "place": {
